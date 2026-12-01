@@ -11,3 +11,6 @@ wheels/
 
 .env
 data
+
+final_code_draft.ipynb
+final_plots_without_models.ipynb
