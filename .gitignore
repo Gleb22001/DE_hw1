@@ -10,4 +10,4 @@ wheels/
 .venv
 
 .env
-data/credit_card_transactions.csv
+data
