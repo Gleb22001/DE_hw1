@@ -1,4 +1,6 @@
-# Данные
+# ДЗ - 1
+
+## Данные
 Сырые данные в формате csv с сайта kaggle:  https://www.kaggle.com/datasets/priyamchoksi/credit-card-transactions-dataset .
 
 Сырые данные включают в себя следующие поля:
@@ -29,3 +31,11 @@
 24) merch_zipcode          -- почтовый индекс магазина, в котором совершена транзакция
 
 Всего в датасете 1296675 строк
+
+
+## База данных на выходе
+
+![alt text](scema-1.png)
+
+
+![alt text](image.png)
